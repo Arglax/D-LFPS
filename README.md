@@ -98,7 +98,7 @@ runDiagnosticScan()
 Generates:
 - CSV: file classifications  
 - Email summary of private/shared/public distribution  
-
+[![Diagnostic Mode](misc/img/img_DiagnosticRunSample.png)](misc/img/img_DiagnosticRunSample.png) 
 ---
 
 # 🌀 Batch Processing Model
@@ -107,6 +107,7 @@ Generates:
 - Resumes exactly where it left off  
 - Prevents re-processing files  
 
+[![Normal Mode](misc/img/img_DLFPSRunSample.png)](misc/img/img_DLFPSRunSample.png) 
 ---
 
 # 📨 Reporting
@@ -121,7 +122,7 @@ Each run produces:
 - Observations based on processing behavior  
 
 CSV is saved to Drive and emailed to the user.
-
+[![Results](misc/img/img_DLFPSResultSample.png)](misc/img/img_DLFPSResultSample.png) 
 ---
 
 # ⚠️ Limitations
