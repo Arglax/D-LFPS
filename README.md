@@ -7,15 +7,15 @@ It enforces strict least-privilege access rules and automatically generates CSV 
 ---
 
 # 📘 Table of Contents  
-- [Features](#features)  
-- [Installation](#installation)  
-- [Permissions Setup](#permissions-setup)  
-- [How to Run](#how-to-run)  
-- [Diagnostic Mode](#diagnostic-mode)  
-- [Batch Processing Model](#batch-processing-model)  
-- [Reporting](#reporting)  
-- [Limitations](#limitations)  
-- [License](#license)  
+- [Features](#-features)  
+- [Installation](#-installation)  
+- [Permissions Setup](#-permissions-setup)  
+- [How to Run](#-how-to-run)  
+- [Diagnostic Mode](#-diagnostic-mode)  
+- [Batch Processing Model](#-batch-processing-model)  
+- [Reporting](#-reporting)  
+- [Limitations](#-limitations)  
+- [License](#-license)  
 
 ---
 
