@@ -121,7 +121,8 @@ Each run produces:
   - Fastest/slowest file  
 - Observations based on processing behavior  
 
-CSV is saved to Drive and emailed to the user.
+CSV is saved to Drive and emailed to the user.  
+
 [![Results](misc/img/img_DLFPSResultSample.png)](misc/img/img_DLFPSResultSample.png) 
 ---
 
@@ -140,6 +141,6 @@ Apps Script Constraints:
 
 # 📄 License
 MIT License  
-Author: **Master Ian**
+Author: **Arglax**
 
 If you find D-LFPS useful, please share or star the repository.  
